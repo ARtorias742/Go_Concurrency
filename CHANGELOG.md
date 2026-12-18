@@ -22,3 +22,8 @@ All notable changes to this project will be documented in this format.
 
 ## [1.0.0] — Initial release
 - Go concurrency practice projects (Goroutines, Mutex, Channels, WaitGroup)
+
+## [1.0.0] — production baseline
+
+### Added
+- Production-grade baseline: CI, tests, docs, licensing, and containerization.
