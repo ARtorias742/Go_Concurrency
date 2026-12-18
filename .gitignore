@@ -40,7 +40,6 @@ logs/
 coverage.out
 
 # Docker
-.dockerignore
 
 # Generated files
 *.pb.go
